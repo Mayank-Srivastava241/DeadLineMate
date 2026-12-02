@@ -1,0 +1,25 @@
+[project]
+name = "deadlinemate"
+version = "1.0.0"
+description = "Student assignment and deadline management API capstone"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "Flask==3.1.1",
+    "Flask-SQLAlchemy==3.1.1",
+    "Flask-JWT-Extended==4.7.1",
+    "APScheduler==3.11.0",
+    "cachetools==5.5.2",
+    "python-dotenv==1.1.0",
+    "reportlab==4.4.1",
+]
+
+[dependency-groups]
+dev = ["pytest==8.4.1"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
